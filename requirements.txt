@@ -2,6 +2,9 @@ pandas
 numpy
 sentence-transformers
 faiss-cpu
+transformers
+torch
 streamlit
-groq
 python-dotenv
+# Optional, only needed if LLM_PROVIDER=groq
+groq
